@@ -1,2 +1,2 @@
-# News-Classification-TextCNN-vs.-Fine-Tuned-DistilBERT-
+# news-classification-distilbert
 News Classification
