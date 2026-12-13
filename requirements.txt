@@ -1,0 +1,12 @@
+# Direct imports from the published notebook; versions not independently validated.
+numpy
+pandas
+matplotlib
+tensorflow
+datasets
+scikit-learn
+ipython
+torch
+transformers
+tqdm
+jupyter
