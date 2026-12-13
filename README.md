@@ -4,6 +4,10 @@ Multi-class text classification of 200K HuffPost articles into 41 categories, co
 
 *Course project for BU DX703 (Advanced Machine Learning & AI), Fall 2026. Python, TensorFlow, PyTorch, Hugging Face.*
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-NLP-FFD21E)
+
+[Explore the analysis notebook](DX703_Final_Project_Notebook_%28Part_A%29.ipynb)
+
 ## Headline result
 
 Fine-tuning only the last two DistilBERT layers on a 40K-article subset beat every other model on macro-F1, and the held-out test score matched validation.
@@ -48,5 +52,10 @@ Final test set (20,035 articles, evaluated once): **64.61% accuracy, 0.5356 macr
 ## Reproduce
 
 1. Download the HuffPost dataset (Hugging Face mirror: `khalidalt/HuffPost`).
-2. `pip install -r requirements.txt`
-3. Run the notebooks in order (set the runtime to a GPU in Colab).
+2. Open [the available notebook](DX703_Final_Project_Notebook_%28Part_A%29.ipynb) in Google Colab with a GPU runtime.
+3. Review its installation cells and dataset paths, then execute in order. Only Part A is currently published; full reproduction of all reported experiments is not established.
+
+## Repository contents
+
+- `DX703_Final_Project_Notebook_(Part_A).ipynb` — published analysis notebook.
+- `README.md` — experiment summary, results and limitations.
